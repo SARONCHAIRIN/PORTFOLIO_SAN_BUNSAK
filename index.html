@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>San Bunsak — IT Support Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of San Bunsak, a Year 3 Information Technology student at Royal University of Phnom Penh (GPA 3.8 / 4.0) based in Dangkor, Phnom Penh."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="San Bunsak" />
+    <meta property="og:title" content="San Bunsak — IT Support Portfolio" />
+    <meta
+      property="og:description"
+      content="Portfolio of San Bunsak, a Year 3 Information Technology student at Royal University of Phnom Penh (GPA 3.8 / 4.0) based in Dangkor, Phnom Penh."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="San Bunsak — IT Support Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of San Bunsak, a Year 3 Information Technology student at Royal University of Phnom Penh (GPA 3.8 / 4.0) based in Dangkor, Phnom Penh."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "San Bunsak",
+        "jobTitle": "IT Support",
+        "email": "mailto:sanbonsak06@gmail.com",
+        "telephone": "+885 9025530",
+        "url": "https://www.sanbonsak07.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Dangkor, Phnom Penh",
+          "addressCountry": "Cambodia"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Royal University of Phnom Penh"
+        }
+      }
+    </script>
+
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('portfolio-theme');
+          var root = document.documentElement;
+          if (savedTheme === 'light') {
+            root.classList.remove('dark');
+          } else {
+            root.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#fafafa] text-zinc-900 dark:bg-[#0a0b0d] dark:text-zinc-100 antialiased selection:bg-[#2563EB]/20 selection:text-[#2563EB] dark:selection:bg-[#3B82F6]/30 dark:selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
